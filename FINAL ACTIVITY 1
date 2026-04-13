@@ -1,0 +1,25 @@
+fruits = ("apple", "banana", "mango", "grapes", "orange")
+tasks = ["wake up", "eat breakfast", "study", "exercise", "sleep"]
+numbers = {1, 2, 3, 4, 5}
+student = {
+    "name": "Joshua",
+    "age": 22,
+    "course": "BSIT"
+}
+tasks.append("do homework")
+tasks.remove("exercise")
+tasks.sort()
+print("Updated tasks:", tasks)
+try:
+    fruits[0] = "pineapple"
+except TypeError as e:
+    print("Error:", e)
+dup_numbers = {1, 2, 2, 3, 4, 4, 5}
+print("Duplicates removed:", dup_numbers)
+dup_numbers.add(6)
+dup_numbers.remove(3)
+print("Updated set:", dup_numbers)
+student["grade"] = "1"
+student["age"] = 22
+print("Keys:", student.keys())
+print("Values:", student.values())
